@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://wsrv.nl/?url=gifdb.com/images/high/a-pixel-art-of-zelda-breath-of-the-wild-with-a-sword-and-shield-06oyhwf4a6avqscl.gif&w=850&h=204&fit=cover&a=center&n=-1" alt="Link em pixel art ao pôr do sol, de The Legend of Zelda: Breath of the Wild" />
+<img width="100%" src="https://wsrv.nl/?url=i.pinimg.com/originals/66/d8/3f/66d83f35b05ea7cd86d13a0dc4a2ca16.gif&w=850&h=150&fit=cover&a=center&n=-1" alt="Floresta à noite em pixel art, com o Link e a pedra da Triforce, de The Legend of Zelda" />
 
 # Bruno Rafael
 
@@ -24,7 +24,7 @@ Nas horas vagas, desenvolvo o **Ossuário**, um metroidvania no Godot.
 </td>
 <td width="42%" align="center" valign="middle">
 
-<img width="340" src="https://i.pinimg.com/originals/66/d8/3f/66d83f35b05ea7cd86d13a0dc4a2ca16.gif" alt="Link em pixel art numa floresta à noite, com a Triforce ao fundo" />
+<img width="300" src="https://storage.ko-fi.com/cdn/useruploads/post/1416177d-2655-4660-9aa6-42d5556fe5ac_zelda-fanart-itzah-anim-gif-squarex1noui.gif" alt="Link tocando ocarina ao lado da Zelda em pixel art, numa floresta com ruínas" />
 
 </td>
 </tr>
