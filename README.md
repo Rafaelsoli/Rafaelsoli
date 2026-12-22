@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://gifdb.com/images/high/a-pixel-art-of-zelda-breath-of-the-wild-with-a-sword-and-shield-06oyhwf4a6avqscl.gif" alt="Link em pixel art ao pôr do sol, de The Legend of Zelda: Breath of the Wild" />
+<img width="100%" src="https://wsrv.nl/?url=gifdb.com/images/high/a-pixel-art-of-zelda-breath-of-the-wild-with-a-sword-and-shield-06oyhwf4a6avqscl.gif&w=850&h=204&fit=cover&a=center&n=-1" alt="Link em pixel art ao pôr do sol, de The Legend of Zelda: Breath of the Wild" />
 
 # Bruno Rafael
 
